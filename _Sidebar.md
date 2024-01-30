@@ -1,7 +1,7 @@
 <details>
 <summary>Installing</summary>
 <ul>
-<li>[NuGet](https://godotengine.org)</li>
-<li>[Godot](https://godotengine.org)</li>
+<li><a href="https://nuget.org">NuGet</a></li>
+<li><a href="https://godotengine.org">Godot</a></li>
 <ul>
 </details>
