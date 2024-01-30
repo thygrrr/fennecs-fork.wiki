@@ -1,7 +1,7 @@
 # Installation
 
-[NuGet](https://github.com/thygrrr/fennECS/wiki/Documentation/NuGet)
-[NuGetMD](https://github.com/thygrrr/fennECS/wiki/Documentation/NuGet.md)
+[NuGet](https://github.com/thygrrr/fennECS/wiki/Documentation/Installation/NuGet)
+[NuGetMD](https://github.com/thygrrr/fennECS/wiki/Documentation/Installation/NuGet.md)
 
 # Core Concepts
 
